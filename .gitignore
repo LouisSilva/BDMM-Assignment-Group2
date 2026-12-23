@@ -6,3 +6,6 @@ __pycache__/
 .vscode
 
 BDMM_HW_tasks.docx
+dumps/
+*.tmp
+~*.*
